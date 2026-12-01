@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "sourceRepository": "https://github.com/2766792840/christmas-tree-gesture",
+  "sourceCommit": "bedd4c8a64d7048d137ca3df6fd7a80844524d30",
+  "sourceFile": "legacy/v1/index.html",
+  "edition": "customized-video-match-offline",
+  "dependencies": {
+    "three": "0.160.0",
+    "@mediapipe/tasks-vision": "0.10.14",
+    "hand_landmarker": "float16/1"
+  },
+  "externalRuntimeRequests": false,
+  "updatePolicy": "Frozen files; no CDN or automatic updates"
+}

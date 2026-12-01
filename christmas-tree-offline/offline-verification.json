@@ -1,0 +1,132 @@
+{
+  "version": "1.0.0",
+  "browser": "Chrome via Playwright; Browser plugin unavailable",
+  "server": "Windows PowerShell TCP loopback server",
+  "network": "All non-local browser requests blocked; fresh context with no caches",
+  "checks": [
+    "Cold browser context loads scene with all non-local network blocked",
+    "Offline tree / wreath / galaxy controls work",
+    "Offline photo upload and gold frame work",
+    "Local WASM + hand model initialize against simulated camera and execute inference",
+    "WASM and hand model served locally with HTTP 200",
+    "390 x 844 mobile view renders offline",
+    "Zero external HTTP requests, zero page errors, zero failed HTTP responses"
+  ],
+  "externalRequests": [],
+  "pageErrors": [],
+  "localResponses": [
+    {
+      "url": "http://localhost:18765/?debug=1&perf=0",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/three/addons/postprocessing/EffectComposer.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/three/addons/postprocessing/RenderPass.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/three/addons/postprocessing/UnrealBloomPass.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/three/addons/postprocessing/OutputPass.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/three/three.module.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/three/addons/shaders/CopyShader.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/three/addons/postprocessing/ShaderPass.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/three/addons/postprocessing/MaskPass.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/three/addons/postprocessing/Pass.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/three/addons/shaders/LuminosityHighPassShader.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/three/addons/shaders/OutputShader.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/vision/vision_bundle.mjs",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/vision/wasm//vision_wasm_internal.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/vision/wasm//vision_wasm_internal.wasm",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/vision/hand_landmarker.task",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/?debug=1&perf=0",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/three/addons/postprocessing/EffectComposer.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/three/addons/postprocessing/RenderPass.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/three/addons/postprocessing/UnrealBloomPass.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/three/addons/postprocessing/OutputPass.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/three/three.module.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/three/addons/shaders/CopyShader.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/three/addons/postprocessing/ShaderPass.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/three/addons/postprocessing/MaskPass.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/three/addons/postprocessing/Pass.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/three/addons/shaders/LuminosityHighPassShader.js",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18765/vendor/three/addons/shaders/OutputShader.js",
+      "status": 200
+    }
+  ],
+  "physicalHandRecognition": "Not tested; simulated webcam tests model loading and inference only"
+}
