@@ -68,10 +68,12 @@ export function newItem(product = {}, price = '') {
 export function pickSpecification(item, product, price) {
   const previous = productsById.get(item.catalogId);
   const keepCarton = item.perCarton && !previous;
+  const keepPackaging = item.packaging !== undefined && item.packaging !== (previous?.packaging ?? product.packaging);
   return {
     ...item, ...newItem(product), family: product.family, catalogId: product.id, code: product.code || '',
     perBox: product.perBox, autoPrice: true, moq: product.moq || 0,
     perCarton: keepCarton ? item.perCarton : product.perCarton,
+    packaging: keepPackaging ? item.packaging : product.packaging,
     variants: item.variants.map(variant => ({ ...variant, price })),
   };
 }

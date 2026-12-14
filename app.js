@@ -1,4 +1,4 @@
-import { companyDefaults, decimalUnits, demoQuote, line, money, newItem, newQuote, newVariant, number, packing, parsePriceFile, pickSpecification, productGroups, productsById, totals, unitPrice, validate } from './quote.js?v=4';
+import { companyDefaults, decimalUnits, demoQuote, line, money, newItem, newQuote, newVariant, number, packing, parsePriceFile, pickSpecification, productGroups, productsById, totals, unitPrice, validate } from './quote.js?v=5';
 import { renderQuote } from './pdf.js?v=4';
 import { importPricingWorkbook, WorkbookImportError } from './pricing-workbook.js?v=4';
 
@@ -65,6 +65,7 @@ function itemHtml(item, i) {
   </div><div class="grid">
     <label class="field"><span>规格</span><select aria-label="规格" data-spec="${i}"${specs?'':' disabled'}>${specs ? `<option value="" disabled${item.catalogId?'':' selected'}>选择规格</option>`+specs.map(product=>option(product.id,product.size,item.catalogId)).join('') : option(item.size,item.size||'历史规格',item.size)}</select></label>
     ${field('每外箱卷数', `${path}perCarton`, item.perCarton, { mode: 'numeric', max: 7, placeholder: '输入卷数' })}
+    ${field('包装方式（英文）', `${path}packaging`, item.packaging, { wide: true, max: 200, placeholder: '例如 OEM box / Neutral box / Individual bag' })}
   </div>
   <div class="item-meta"><span class="muted" data-packing="${i}">${escape(packing(item)).replaceAll('\n',' · ')}</span>
     ${item.size ? (price ? `<span class="unit-price">US$${escape(price)} / 卷</span>` : item.catalogId ? btn('设置本机单价','setup-price','quiet',i) : '') : ''}
